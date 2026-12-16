@@ -1,20 +1,24 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Vansh Sharma — Systems, AI and Fintech" width="100%" />
+<img src="./assets/hero.svg" width="100%" alt="Vansh Sharma — Independent engineering"/>
 
-**Software engineering · Systems programming · Applied AI**
-
-[Explore my work](#selected-work) · [Engineering interests](#engineering-interests) · [GitHub activity](#activity)
+<sub>SOFTWARE ENGINEERING &nbsp; / &nbsp; SYSTEMS RESEARCH &nbsp; / &nbsp; APPLIED INTELLIGENCE</sub>
 
 </div>
 
-## 01 / About
+<br/>
 
-I'm Vansh Sharma, a computer science engineer interested in the infrastructure behind modern software: how requests are processed, how data is stored, how markets match orders, and how intelligent systems interact with real-world services.
+## Engineering at the intersection.
 
-My projects span low-level Java and C++ systems, full-stack products, financial infrastructure prototypes and AI agent tooling. I enjoy moving from an idea to a working implementation and exploring the engineering trade-offs along the way.
+I explore the systems beneath the interface — how markets match orders, how data moves and persists, and how intelligent software interacts with real-world services.
 
-## 02 / Selected work
+My work spans experimental financial infrastructure, concurrent systems, agent tooling and full-stack products.
+
+<br/>
+
+## Selected works
+
+<sub>01 — 07 / A COLLECTION OF ENGINEERING PROJECTS</sub>
 
 <div align="center">
 
@@ -28,37 +32,34 @@ My projects span low-level Java and C++ systems, full-stack products, financial 
 
 </div>
 
-These are personal projects and prototypes; see the individual repositories for implementation details and limitations.
+<sub>Personal projects and experimental prototypes. Implementation details and limitations are documented in the repositories.</sub>
 
-## 03 / Engineering interests
+<br/>
 
-```text
-SYSTEMS          Networking · Concurrency · Storage · Performance
-AI               Agents · Tool integrations · Data infrastructure
-FINTECH          Matching engines · Payment infrastructure · Digital money
-PRODUCT          APIs · Full-stack applications · Developer experience
-```
+## Areas of exploration
 
-**Languages and tools explored across projects**
+| 01 / Systems | 02 / Intelligence | 03 / Capital |
+| :--- | :--- | :--- |
+| Networking | Agent tooling | Market microstructure |
+| Concurrency | Data infrastructure | Digital money |
+| Storage engines | Service integrations | Payment infrastructure |
 
-Java · C++ · TypeScript · JavaScript · Python · React · Next.js · Node.js · Express · PostgreSQL · SQLite · Git · Docker
+**Tools:** Java · C++ · TypeScript · Python · React · Next.js · Node.js · PostgreSQL · SQLite · Git
 
-<img src="./assets/signal.svg" width="100%" alt="Animated engineering signal" />
+<br/>
 
-## 04 / Activity
+## Activity / In motion
 
 <div align="center">
 
-[![GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=vanshhshh&bg_color=0d1520&color=b8c9d9&line=55e9b4&point=f2f6fc&hide_border=true)](https://github.com/vanshhshh)
+[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=vanshhshh&bg_color=101017&color=b7accd&line=b4a3e0&point=f3effb&hide_border=true)](https://github.com/vanshhshh)
 
 </div>
-
-For the latest contributions and repository history, see my [GitHub activity](https://github.com/vanshhshh?tab=overview) and [all repositories](https://github.com/vanshhshh?tab=repositories).
 
 ---
 
 <div align="center">
 
-**Build with curiosity. Engineer with intent.**
+<sub>VANSH SHARMA &nbsp; / &nbsp; [ALL REPOSITORIES](https://github.com/vanshhshh?tab=repositories)</sub>
 
 </div>
