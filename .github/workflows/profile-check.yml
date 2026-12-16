@@ -1,0 +1,26 @@
+name: Profile integrity
+on:
+  push:
+    paths:
+      - README.md
+      - assets/**
+      - .github/workflows/profile-check.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate local assets
+        run: |
+          python - <<'PY'
+          import pathlib, re, xml.etree.ElementTree as ET
+          readme = pathlib.Path("README.md").read_text()
+          for path in re.findall(r'src="(\./assets/[^"]+)"', readme):
+              assert pathlib.Path(path).is_file(), path
+          for path in pathlib.Path("assets").glob("*.svg"):
+              ET.parse(path)
+          print("Profile assets validated")
+          PY
