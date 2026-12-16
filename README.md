@@ -16,15 +16,17 @@ My projects span low-level Java and C++ systems, full-stack products, financial 
 
 ## 02 / Selected work
 
-| Project | Engineering focus |
-| :--- | :--- |
-| **[Mini Trading Engine](https://github.com/vanshhshh/mini-trading-engine)** | C++17 matching engine project with price-time priority, market data, WebSocket and REST APIs, SQLite and a React dashboard. |
-| **[GATE](https://github.com/vanshhshh/Gate)** | Cross-border digital currency transfer prototype with a dashboard, transfer workflows and activity tracking. React, TypeScript and Express. |
-| **[GoPitch](https://github.com/vanshhshh/GoPitch)** | Fundraising software exploring investor matching, pitch decks and personalized outreach. Next.js, Express and PostgreSQL. |
-| **[Java HTTP Server](https://github.com/vanshhshh/java-multithreaded-http-server)** | Framework-free HTTP server project exploring TCP sockets, bounded thread pools, routing and backpressure. |
-| **[Java In-Memory Database](https://github.com/vanshhshh/java-inmemory-database)** | Redis-inspired key-value store exploring concurrency, LRU eviction, TTL and persistence. |
-| **[AI Office OS](https://github.com/vanshhshh/ai_office)** | Experimental multi-agent architecture and SaaS control-plane scaffold with integration and observability tooling. |
-| **[Schedura](https://github.com/vanshhshh/Schedura)** | Scheduling and booking application with calendar integration, Next.js, Prisma and PostgreSQL. |
+<div align="center">
+
+<a href="https://github.com/vanshhshh/mini-trading-engine"><img src="./assets/mini-trading-engine.svg" width="48%" alt="mini-trading-engine"/></a>
+<a href="https://github.com/vanshhshh/Gate"><img src="./assets/Gate.svg" width="48%" alt="Gate"/></a>
+<a href="https://github.com/vanshhshh/ai_office"><img src="./assets/ai_office.svg" width="48%" alt="ai_office"/></a>
+<a href="https://github.com/vanshhshh/GoPitch"><img src="./assets/GoPitch.svg" width="48%" alt="GoPitch"/></a>
+<a href="https://github.com/vanshhshh/java-multithreaded-http-server"><img src="./assets/java-multithreaded-http-server.svg" width="48%" alt="java-multithreaded-http-server"/></a>
+<a href="https://github.com/vanshhshh/java-inmemory-database"><img src="./assets/java-inmemory-database.svg" width="48%" alt="java-inmemory-database"/></a>
+<a href="https://github.com/vanshhshh/Schedura"><img src="./assets/Schedura.svg" width="48%" alt="Schedura"/></a>
+
+</div>
 
 These are personal projects and prototypes; see the individual repositories for implementation details and limitations.
 
@@ -40,6 +42,8 @@ PRODUCT          APIs · Full-stack applications · Developer experience
 **Languages and tools explored across projects**
 
 Java · C++ · TypeScript · JavaScript · Python · React · Next.js · Node.js · Express · PostgreSQL · SQLite · Git · Docker
+
+<img src="./assets/signal.svg" width="100%" alt="Animated engineering signal" />
 
 ## 04 / Activity
 
