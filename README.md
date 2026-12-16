@@ -1,20 +1,6 @@
 <div align="center">
-
-<img src="./assets/hero.svg" width="100%" alt="Vansh Sharma — Independent engineering"/>
-
-<sub>SOFTWARE ENGINEERING &nbsp; / &nbsp; SYSTEMS RESEARCH &nbsp; / &nbsp; APPLIED INTELLIGENCE</sub>
-
+<img src="./assets/immersive.svg" width="100%" alt="Vansh Sharma — software engineering, systems, AI and financial infrastructure. Animated nebula portfolio." />
 </div>
-
-<br/>
-
-## Engineering at the intersection.
-
-I explore the systems beneath the interface — how markets match orders, how data moves and persists, and how intelligent software interacts with real-world services.
-
-My work spans experimental financial infrastructure, concurrent systems, agent tooling and full-stack products.
-
-<br/>
 
 ## Selected works
 
@@ -36,17 +22,6 @@ My work spans experimental financial infrastructure, concurrent systems, agent t
 
 <br/>
 
-## Areas of exploration
-
-| 01 / Systems | 02 / Intelligence | 03 / Capital |
-| :--- | :--- | :--- |
-| Networking | Agent tooling | Market microstructure |
-| Concurrency | Data infrastructure | Digital money |
-| Storage engines | Service integrations | Payment infrastructure |
-
-**Tools:** Java · C++ · TypeScript · Python · React · Next.js · Node.js · PostgreSQL · SQLite · Git
-
-<br/>
 
 ## Activity / In motion
 
